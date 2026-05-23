@@ -1,0 +1,61 @@
+From: support@techcorp.io
+Date: Mon, 4 Mar 2024 09:14:00 +0200
+Subject: Weekly digest - user signups and billing alerts
+
+Hi team,
+
+Here's this week's summary pulled from the CRM. Please review before EOD.
+
+--- New Signups ---
+
+1. Pascal Niyonkuru signed up via the referral page. Contact: pascal.niyonkuru@gmail.com | Phone: +250 788 456 123
+   Payment card on file: 4111 1111 1111 1111 | Plan: Basic | Amount: $29.99
+
+2. Amara Diallo registered on 2024-03-01. Email: amara.d@yahoo.fr | Alt phone: +221-77-234-56-78
+   Card: 5500 0055 5555 5559 | Amount: RWF 45,000
+
+3. Kefilwe Sithole — staff onboarding. Official email: k.sithole@alueducation.com
+   SI contact: sithole.k@si.alueducation.com | Card: 3714 496353 98431 | Amount: $150.00
+
+4. Grace Mwangi — alumni network. Email: grace.m@alumni.alueducation.com
+   Phone: 0722 123 456 | Submitted at: 11:30 AM
+
+
+======= Flagged Entries (do not process) =======
+
+5. Suspicious signup attempt at 14:52:
+   Email field contained: notareal@@email..com
+   Card field: 0000 0000 0000 0000
+   Message body: '; DROP TABLE users; --
+   IP flagged by firewall
+
+6. Bot submission received at 03:17 AM:
+   Name: <script>alert("xss")</script>
+   Email: hacker@evil.com
+   Link sent in body: http://alueducation.com.phishing-site.xyz/login
+   Card: 1234 5678 9012 3456
+
+--- Support tickets ---
+
+Ticket #2041 | 2024-03-03 | 08:00 AM
+From: james.okafor@hotmail.com
+Re: billing issue with card 4000 0000 0000 0002
+Amount disputed: $75.00
+Contact: +234 801 234 5678
+Profile link: https://portal.alueducation.com/users/james-okafor
+Note: #billing #dispute
+
+Ticket #2042 | 2024-03-04 | 16:45
+From: admissions@alueducation.com
+Cc: ops@alueducation.com
+Re: ALU SI intake form issue
+Link: https://si.alueducation.com/apply?intake=2024
+Note: #admissions #si #urgent
+
+Ticket #2043 | 2024-03-04 | 23:59
+From: noreply@fake-alu-login.net
+Message: Click here to verify: https://totally-legit.ru/alu/verify
+Card provided: 9999 9999 9999 9999
+Amount: $0.01
+Note: #phishing
+

@@ -1,0 +1,60 @@
+{
+  "security": {
+    "skipped_lines": [
+      "--- New Signups ---",
+      "Message body: '; DROP TABLE users; --",
+      "Name: <script>alert(\"xss\")</script>",
+      "--- Support tickets ---"
+    ],
+    "flagged_urls": [
+      "http://alueducation.com.phishing-site.xyz/login",
+      "https://totally-legit.ru/alu/verify"
+    ]
+  },
+  "emails": {
+    "alu": [
+      "k*******e@alueducation.com",
+      "s*******k@si.alueducation.com",
+      "g*****m@alumni.alueducation.com",
+      "a********s@alueducation.com",
+      "o*s@alueducation.com"
+    ],
+    "other": [
+      "s*****t@techcorp.io",
+      "p**************u@gmail.com",
+      "a*****d@yahoo.fr",
+      "h****r@evil.com",
+      "j**********r@hotmail.com",
+      "n*****y@fake-alu-login.net"
+    ]
+  },
+  "credit_cards": {
+    "valid": [
+      "**** **** **** 1111",
+      "**** **** **** 5559",
+      "**** **** **** 0000",
+      "**** **** **** 0002"
+    ],
+    "invalid": [
+      "**** **** **** 3456",
+      "**** **** **** 9999"
+    ],
+    "note": "masked - only last 4 digits shown"
+  },
+  "phones": [
+    "+250 788 456 123",
+    "0722 123 456",
+    "+234 801 234 5678"
+  ],
+  "urls": [
+    "https://portal.alueducation.com/users/james-okafor",
+    "https://si.alueducation.com/apply?intake=2024"
+  ],
+  "currency": [
+    "$29.99",
+    "RWF 45,000",
+    "$150.00",
+    "$75.00",
+    "$0.01"
+  ]
+}
